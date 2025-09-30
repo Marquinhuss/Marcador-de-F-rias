@@ -12,7 +12,7 @@ import lombok.Data;
 
 @Data
 @Entity
-public class Ferias {
+public class PedidoDeFerias {
     
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
